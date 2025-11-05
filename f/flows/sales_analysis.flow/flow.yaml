@@ -1,0 +1,17 @@
+summary: Simple Sales Analysis
+value:
+  modules:
+    - id: main
+      value:
+        type: script
+        path: f/scripts/main_analysis
+        input_transforms:
+          sales_data:
+            type: static
+            value:
+              product: ["A", "B", "C"]
+              revenue: [1000, 1500, 1200]
+              units: [10, 15, 12]
+          threshold:
+            type: static
+            value: 1300
